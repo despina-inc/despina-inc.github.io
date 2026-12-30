@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://despina-inc.github.io/art/sitemap.xml
